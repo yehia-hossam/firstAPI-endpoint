@@ -28,6 +28,3 @@ The server exposes two lightweight endpoints:
     "message": "Welcome to my first API!",
     "status": "success"
   }
-
-
-  ذ
